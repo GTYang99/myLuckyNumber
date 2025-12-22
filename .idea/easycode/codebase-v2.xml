@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/app/src/androidTest/java/com/example/myluckynumber/ExampleInstrumentedTest.java;/Users/a10362/AndroidStudioProjects/myLuckyNumber/app/src/main/java/com/example/myluckynumber/MainActivity.java;/Users/a10362/AndroidStudioProjects/myLuckyNumber/app/src/main/java/com/example/myluckynumber/SecondActivity.java;/Users/a10362/AndroidStudioProjects/myLuckyNumber/app/src/test/java/com/example/myluckynumber/ExampleUnitTest.java;/Users/a10362/AndroidStudioProjects/myLuckyNumber/app/build.gradle.kts;/Users/a10362/AndroidStudioProjects/myLuckyNumber/build.gradle.kts;/Users/a10362/AndroidStudioProjects/myLuckyNumber/settings.gradle.kts" />
+  </component>
+</project>
